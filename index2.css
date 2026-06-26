@@ -1,0 +1,75 @@
+body{
+    background-color: #19080A;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    color: rgb(255, 178, 0);
+}
+
+.começo{
+    display: flex;
+    justify-content: center;
+    color: rgb(255, 178, 0);
+    font-family: 'Arapey', sans-serif;
+}
+.menu{
+color:rgb(255, 178, 0) ;
+display: flex;
+justify-content: space-between;
+margin-top: 100px;
+
+}
+.linha{
+   border-color: rgb(255, 178, 0);
+   color:rgb(255, 178, 0);
+    width: 500px;
+  
+}
+
+
+.amarelo{
+    color:rgb(255, 178, 0) ;
+   
+}
+.margarita{
+    display: flex;
+    justify-content: space-between;
+    width: 500px;
+    margin-top: 50px;
+}
+.lista{
+    
+    margin-top: 100px;
+ 
+}
+.branco{
+    color: white;
+    
+    
+    }
+
+
+.linha2{
+    border-color: rgb(255, 178, 0);
+   color:rgb(255, 178, 0);
+    width: 500px;
+    
+   
+}
+
+
+
+
+
+main{
+width: 100%;
+    display: flex;
+   
+  justify-content: space-evenly;
+
+}

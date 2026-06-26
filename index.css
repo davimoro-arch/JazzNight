@@ -1,0 +1,337 @@
+nav{
+    width: 100%;
+position: fixed;
+}
+
+
+p{
+    font-family: 'Anybody', sans-serif;
+}
+
+
+.branco{
+    color: white;
+    font-size: 60px;
+}
+
+.branco2{
+color: white;
+
+}
+
+div{
+    display: flex;
+
+    justify-content: center;
+    background-color: #19080A; 
+    }
+ol{
+    display: flex;
+    gap: 125px;
+    align-items: center;
+    font-size: 20px;
+    list-style: none;
+}
+img{
+    height: 60px;
+    width: 50px;
+    color : white;
+}
+a{
+    text-decoration: none;
+    
+    color: white;
+}
+.material-symbols-outlined{
+
+text-align: center;
+color: white;
+font-size: 500px;
+}
+#iconemenu{ font-size: 50px;
+
+}
+
+.logo{
+    height: 300px;
+    width: 300px;
+    text-align: center;
+    padding: 0px;
+}
+.fundo1{
+    background-image: url("download\ \(38\).jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+body{
+    margin: 0;
+    
+}
+.VerMenu{
+   text-align: center;
+    color: rgb(0, 0, 0);
+}
+body{background-color: #19080A;}
+
+.interno{
+    height: 700px;
+    width: 800px;
+    margin-left: 100px;
+    }
+.ambiente{
+    display: flex;
+    color: white;
+}
+.experiencia{
+    
+    color: rgb(255, 178, 0)
+}
+.palco{
+    
+    color: white;
+    display: flex;
+   margin-left: 50px;
+}
+.VerMenu{
+    align-items: center;
+    justify-content: center;
+    border: 10px solid rgb(255, 178, 0);
+    font-size: 20px;
+    background-color: rgb(255, 178, 0);
+    border-radius: 10px;
+    width: 150px;   
+}
+
+   .ambiente2{
+    margin-left: 90px;
+    flex-direction: column;
+    font-size: 20px;
+   }
+   .interno2{
+    height: 700px;
+    width: 700px;
+    margin-left: 200px;
+   margin-right: 50px;
+    }
+    .micro{
+        display: flex;
+        
+    }
+  
+.tudo{
+    flex-direction: column;
+}
+.horario{
+    color:rgb(255, 178, 0); ;
+    display: flex;
+   
+}
+
+.normal{
+    justify-content: center;
+align-items: center;
+    margin: 0;
+}
+.experiencia2{
+border-color: rgb(255, 178, 0);
+
+margin-right: 10px;
+
+}
+
+
+.experiencia22{
+width: 2px;
+height: 80px;
+margin:  0 ;
+margin-top: 50px;
+
+}
+.horario2{
+    display: flex;
+    gap: 110px;
+}
+.calendario{
+    display: flex;
+    
+}
+.programacao{
+    color: white;
+    display: flex;
+    gap: 20px;
+}
+.experiencia3{
+    border-color: rgb(255, 178, 0);
+    width: 1100px;
+    margin-top: 20px;
+    opacity: 10%;
+    
+
+}
+
+.programacao2{
+color: rgb(255, 178, 0);
+    display: flex;
+  align-items: center;
+    text-align: left;
+    margin: auto;
+   justify-content: center;
+   margin-top: 5px;
+}
+.divisao1{
+flex-direction: column;
+padding: 0px;
+margin: 0px;
+width: 100px;
+}
+h1{
+    margin-bottom: -20px; 
+
+}
+.divisao2{
+  
+    margin-right: 600px;
+    flex-direction: column;
+}
+
+.dias{
+    display: flex;
+    color: rgb(255, 178, 0);
+    align-items: center;
+    justify-content: center;
+   
+}
+.dias1{
+    flex-direction: column;
+   
+  gap: 20px;
+}
+.h2{
+    margin-bottom: -20px;
+    margin-top: 0;
+}
+h2{
+    margin-bottom: -20px;
+}
+.programacao3{
+    color:rgb(255, 178, 0) ;
+    display: flex;
+    gap: 20px;
+    margin-left: 275px;
+}
+
+.criações{
+    color: rgb(255, 178, 0);
+    display: flex;
+    justify-content: center;
+}
+
+.Nossas{
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.imagembebidas{
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+.imagembebidas img{
+    width: 375px;
+    height: 400px;
+}
+
+.texto{
+    color: rgb(255, 178, 0);
+    width: 400px;
+  
+    
+    
+}
+.imagembebidas2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.imagem1{
+    width: 500px;
+    height: 300px;
+margin-left: 150px;
+}
+
+
+.imagem2{
+    width: 400px;
+    height: 400px;
+margin-left: 125px;
+}
+
+.imagem3{
+    width: 400px;
+    height: 200px;
+    margin-left: 350px;
+}
+
+.imagem4{
+    width: 500px;
+    height: 200px;
+    margin-left: 100px;
+}
+
+
+
+.imagemdosnegocio{
+display: flex;
+}
+.textobranco{
+    color: white;
+    display: flex;
+    justify-content: center;  
+}
+.meio{
+    display: flex;
+    justify-content: center;
+}
+
+.final{
+    color:rgb(255, 178, 0);
+    margin-left: 650px;
+    font-family: 'Cinzel', sans-serif;
+}
+
+.footer{
+margin-left: 200px;
+display: flex;
+flex-direction: column;
+color: white;
+}
+
+.footer2{
+margin-left: 600px;
+display: flex;
+flex-direction: column;
+color: white;
+}
+.finalfinal{
+display: flex;
+justify-content: space-around;
+
+}
+
+.footer3{
+    color:rgb(255, 178, 0);
+    margin-left: 800px;
+}
+
+.margem{
+    margin: 0;
+}
